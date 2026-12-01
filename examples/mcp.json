@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "eventbrite": {
+      "url": "https://api.universalmcp.app/mcp/eventbrite"
+    },
+    "zendesk": {
+      "url": "https://api.universalmcp.app/mcp/zendesk"
+    },
+    "freshdesk": {
+      "url": "https://api.universalmcp.app/mcp/freshdesk"
+    }
+  }
+}
