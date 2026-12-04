@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Customer Support & Success by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/customer-support/](https://lancasteragentic.github.io/customer-support/) and live at [https://universalmcp.app/category/customer-support-and-success](https://universalmcp.app/category/customer-support-and-success):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Helpdesk & Omnichannel Support Ticketing](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/helpdesk-ticketing-mcp-servers.md)** | 516 | [Docs Page](https://lancasteragentic.github.io/customer-support/helpdesk-ticketing/) |
+| **[Live Chat, Messaging & In-App Support](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/live-chat-conversational-mcp-servers.md)** | 396 | [Docs Page](https://lancasteragentic.github.io/customer-support/live-chat-conversational/) |
+| **[Customer Success (CS), Health Scores & Renewals](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/customer-success-platforms-mcp-servers.md)** | 112 | [Docs Page](https://lancasteragentic.github.io/customer-support/customer-success-platforms/) |
+| **[IT Service Management (ITSM) & Internal Helpdesk](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/it-service-management-itsm-mcp-servers.md)** | 106 | [Docs Page](https://lancasteragentic.github.io/customer-support/it-service-management-itsm/) |
+| **[Contact Centers (CCaaS), IVR & Call Queues](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/call-center-contact-ccas-mcp-servers.md)** | 166 | [Docs Page](https://lancasteragentic.github.io/customer-support/call-center-contact-ccas/) |
+| **[Knowledge Bases, Help Centers & Documentation](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/knowledge-base-self-service-mcp-servers.md)** | 140 | [Docs Page](https://lancasteragentic.github.io/customer-support/knowledge-base-self-service/) |
+| **[Voice of Customer, NPS, CSAT & Surveys](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/voice-of-customer-surveys-mcp-servers.md)** | 439 | [Docs Page](https://lancasteragentic.github.io/customer-support/voice-of-customer-surveys/) |
+| **[Customer Communities, Forums & Feedback Portals](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/community-forums-portals-mcp-servers.md)** | 231 | [Docs Page](https://lancasteragentic.github.io/customer-support/community-forums-portals/) |
+| **[Warranty Claims, RMA & Hardware Support](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/field-warranty-rma-support-mcp-servers.md)** | 879 | [Docs Page](https://lancasteragentic.github.io/customer-support/field-warranty-rma-support/) |
+| **[Status Pages, Outage Comms & Customer Incident Ops](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/industries/sla-incident-response-mcp-servers.md)** | 213 | [Docs Page](https://lancasteragentic.github.io/customer-support/sla-incident-response/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Customer Support & Success Software Integrations
 
 | Software | Category | Description | Connect |
