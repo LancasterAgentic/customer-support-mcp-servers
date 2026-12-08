@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "eventbrite": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/eventbrite"
+    },
+    "zendesk": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/zendesk"
+    },
+    "freshdesk": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/freshdesk"
+    }
+  }
+}
