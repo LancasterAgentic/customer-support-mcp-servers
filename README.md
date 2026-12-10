@@ -5,6 +5,7 @@
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/LICENSE)
 
+> Universal MCP (by Lancaster Agentic LLC) connects customer support & success software to ChatGPT, Claude, Gemini, and Copilot so teams can search tickets, summarize customer history, draft replies, and route escalations with per-user read-only defaults, optional writes, and zero stored business records.
 Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **742 helpdesk, live chat, customer success, ticketing, and service desk software** over stateless remote Streamable HTTP MCP.
 
 Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
@@ -14,7 +15,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@universalmcp.app`)
 
 ---
 
@@ -50,6 +51,15 @@ Every single software tool in this vertical is organized into fast-loading `40-8
 | **Part 002** | 239 | `Eventspot` to `etrack1` | 60.6 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/stacks/part-002.md) |
 | **Part 003** | 242 | `Filmgrail` to `Convide Online` | 60.7 KB | [Browse 242 Tools](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/stacks/part-003.md) |
 | **Part 004** | 20 | `RWB Software` to `TrueConf Kiosk` | 6.7 KB | [Browse 20 Tools](https://github.com/LancasterAgentic/customer-support-mcp-servers/blob/main/stacks/part-004.md) |
+
+## Security, Privacy & Governance
+
+- **Operator / Legal Entity:** Lancaster Agentic LLC (`support@universalmcp.app`)
+- **Security Architecture & Controls:** [https://universalmcp.app/security](https://universalmcp.app/security)
+- **Data Processing Addendum (DPA):** [https://universalmcp.app/dpa](https://universalmcp.app/dpa)
+- **Subprocessors List:** [https://universalmcp.app/subprocessors](https://universalmcp.app/subprocessors)
+- **Privacy Policy & Terms:** [Privacy](https://universalmcp.app/privacy) | [Terms](https://universalmcp.app/terms)
+- **Stateless Pass-Through:** Per-person, per-area Off / Read-Only / Read & Write permissions, envelope-encrypted OAuth/API credentials, zero stored business records, and zero AI model training.
 
 ---
 
